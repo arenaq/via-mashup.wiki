@@ -1,3 +1,1 @@
-Welcome to the via-mashup wiki!
-
-- SOmething with GPS senzor or photo...
+.
